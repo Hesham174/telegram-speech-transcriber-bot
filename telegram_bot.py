@@ -47,7 +47,7 @@ bot’s token and execute the script.  For example:
 
 .. code-block:: bash
 
-    export TELEGRAM_BOT_TOKEN=8042429025:AAG7f012htV1avfLvjxu4ILQXHYqcCUsWDs
+    export TELEGRAM_BOT_TOKEN=<YOUR_TELEGRAM_BOT_TOKEN>
     python telegram_bot.py
 
 Alternatively, you can hard‑code the token by replacing the
